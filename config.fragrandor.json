@@ -1,0 +1,225 @@
+{
+  "_lisez_moi": "Les textes et la FAQ se modifient ici. Les clés secrètes (API) vont dans les variables d'environnement, voir README.",
+  "nomBoutique": "FRAGRANDOR",
+  "adresse": "📍 15 rue du Sausset, 93290 Tremblay-en-France",
+  "telephone": "+33 7 73 55 32 00",
+  "siteCommande": "https://fragrandor.fr",
+  "fuseauHoraire": "Europe/Paris",
+  "horaires": {
+    "_format": "jour: [ouverture, fermeture] en HH:MM, ou null si fermé. 1 = lundi ... 7 = dimanche",
+    "1": [
+      "09:00",
+      "18:00"
+    ],
+    "2": [
+      "09:00",
+      "18:00"
+    ],
+    "3": [
+      "09:00",
+      "18:00"
+    ],
+    "4": [
+      "09:00",
+      "18:00"
+    ],
+    "5": [
+      "09:00",
+      "18:00"
+    ],
+    "6": [
+      "09:00",
+      "18:00"
+    ],
+    "7": null
+  },
+  "delaiAvantNouveauMenuHeures": 12,
+  "pauseApresReponseHumaineHeures": 6,
+  "pauseApresDemandeConseillerHeures": 12,
+  "messageAccueil": "Bonjour 👋 Bienvenue chez *FRAGRANDOR*, grossiste en parfums de Dubaï.\n\nRépondez avec un chiffre :\n1️⃣ Prix / catalogue\n2️⃣ Minimum de commande\n3️⃣ Adresse & horaires\n4️⃣ Livraison\n5️⃣ Commander en ligne\n6️⃣ Paiement\n7️⃣ Nouveautés / arrivages\n0️⃣ Parler à un conseiller\n\n🛒 https://fragrandor.fr",
+  "messageHorsHoraires": "Bonsoir 🌙 *FRAGRANDOR* est fermé pour le moment. Votre message est bien reçu, un conseiller vous répond dès l'ouverture.\n\n🛒 Commandez dès maintenant 24h/24 : https://fragrandor.fr\n\nTapez *menu* pour les infos (prix, minimum, livraison…).",
+  "messageConseiller": "✅ C'est noté, un conseiller vous répond très vite. Pour aller plus vite, envoyez-nous la liste des produits et quantités souhaités.",
+  "messageNonCompris": "✅ Bien reçu, un conseiller traite votre demande au plus vite.\n\nEn attendant : tapez *menu* pour les infos (prix, minimum, livraison…) ou commandez sur https://fragrandor.fr",
+  "faq": [
+    {
+      "id": "prix",
+      "numero": "1",
+      "motsCles": [
+        "prix",
+        "tarif",
+        "catalogue",
+        "combien",
+        "cout",
+        "liste",
+        "c combien",
+        "prix de gros",
+        "tarifs"
+      ],
+      "reponse": "💰 Tous nos prix sont sur https://fragrandor.fr (prix TTC).\nLe prix à l'unité baisse avec la quantité : plus vous prenez dans une même gamme de prix (toutes références confondues), moins vous payez.\n\n✨ Lots Collection Privée Édition Élixir (vous composez vos senteurs) : 4 € la pièce par 12, 3,50 € par 30, 3 € par 50, 2,50 € par 100 et 300.\n\nPour un devis gros volume, tapez *0*."
+    },
+    {
+      "id": "minimum",
+      "numero": "2",
+      "motsCles": [
+        "minimum",
+        "mini",
+        "min de commande",
+        "quantite minimum",
+        "a partir de"
+      ],
+      "reponse": "📦 Minimum de commande : 100 € TTC.\n🛒 https://fragrandor.fr"
+    },
+    {
+      "id": "adresse",
+      "numero": "3",
+      "motsCles": [
+        "adresse",
+        "ou etes vous",
+        "localisation",
+        "horaire",
+        "ouvert",
+        "heure",
+        "fermeture",
+        "venir",
+        "magasin",
+        "boutique",
+        "ouverts",
+        "ouvrez",
+        "fermez",
+        "adresse exacte"
+      ],
+      "reponse": "📍 15 rue du Sausset, 93290 Tremblay-en-France\n🕘 Horaires : A COMPLETER\n\nItinéraire : https://maps.google.com/?q=15+rue+du+Sausset+93290+Tremblay-en-France"
+    },
+    {
+      "id": "livraison",
+      "numero": "4",
+      "motsCles": [
+        "livraison",
+        "livrer",
+        "expedition",
+        "envoi",
+        "colis",
+        "frais de port",
+        "delai",
+        "transporteur",
+        "europe",
+        "etranger",
+        "livrez",
+        "livre",
+        "livrer",
+        "livraisons",
+        "expediez",
+        "envoyez"
+      ],
+      "reponse": "🚚 Livraison : 30 € TTC par tranche de 30 kg.\nDélais et pays livrés : A COMPLETER"
+    },
+    {
+      "id": "commander",
+      "numero": "5",
+      "motsCles": [
+        "commander",
+        "commande",
+        "acheter",
+        "site",
+        "lien"
+      ],
+      "reponse": "🛒 Commandez directement sur https://fragrandor.fr, disponible 24h/24.\nVous préférez commander par message ? Envoyez la liste des produits + quantités, un conseiller prépare votre facture."
+    },
+    {
+      "id": "paiement",
+      "numero": "6",
+      "motsCles": [
+        "paiement",
+        "payer",
+        "virement",
+        "carte",
+        "especes",
+        "cb",
+        "facture"
+      ],
+      "reponse": "💳 Moyens de paiement : A COMPLETER"
+    },
+    {
+      "id": "nouveautes",
+      "numero": "7",
+      "motsCles": [
+        "nouveau",
+        "nouveaute",
+        "arrivage",
+        "stock",
+        "dispo",
+        "disponible",
+        "reassort",
+        "rupture"
+      ],
+      "reponse": "✨ Nos nouveautés et arrivages sont sur https://fragrandor.fr.\nPour savoir si un produit précis est en stock, envoyez son nom ou sa photo et tapez *0*."
+    }
+  ],
+  "motsClesConseiller": [
+    "0",
+    "conseiller",
+    "humain",
+    "quelqu un",
+    "parler",
+    "appeler",
+    "rappel",
+    "devis",
+    "urgent",
+    "probleme",
+    "reclamation",
+    "remboursement"
+  ],
+  "motsClesMenu": [
+    "menu",
+    "bonjour",
+    "salut",
+    "slt",
+    "bjr",
+    "hello",
+    "salam",
+    "cc",
+    "coucou",
+    "info",
+    "infos"
+  ],
+  "maxReponsesBotParClientParHeure": 6,
+  "menuInteractif": {
+    "bouton": "Voir le menu",
+    "titre": "FRAGRANDOR",
+    "intro": "Bonjour 👋 Bienvenue chez *FRAGRANDOR*, grossiste en parfums de Dubaï.\n\nChoisissez une option dans le menu ou posez votre question.\n🛒 Commande 24h/24 : https://fragrandor.fr",
+    "lignes": [
+      [
+        "1",
+        "💰 Prix / catalogue"
+      ],
+      [
+        "2",
+        "📦 Minimum de commande"
+      ],
+      [
+        "3",
+        "📍 Adresse & horaires"
+      ],
+      [
+        "4",
+        "🚚 Livraison"
+      ],
+      [
+        "5",
+        "🛒 Commander en ligne"
+      ],
+      [
+        "6",
+        "💳 Paiement"
+      ],
+      [
+        "7",
+        "✨ Nouveautés / arrivages"
+      ],
+      [
+        "0",
+        "👤 Parler à un conseiller"
+      ]
+    ]
+  }
+}
